@@ -1,7 +1,7 @@
 ---
 title: 'Does a quantum clock still obey the bound? `\\[1.2ex]\large\itshape`{=latex} Introductory text to A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering'
 author: "Michaël Perreault"
-date: "2026-11-26"
+date: "2026-11-29"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -15,7 +15,7 @@ DOI of this text: [doi:10.5281/zenodo.24576562](https://doi.org/10.5281/zenodo.2
 
 This is an introductory text to the research paper *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering* [[Per26]](https://doi.org/10.5281/zenodo.24575468), by the same author. The paper has the proofs and the computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed.
 
-Three cautions come first, because the paper puts them first. This is about a **reduced model**: one ray, one pattern of distortion, one direction of squeezing. It is not about full quantum gravity. The ordering result holds **at the vacuum, the quietest quantum state, and for a small quantum effect**, not for every state and every strength. And the main question, whether the bound holds as a full statement about operators, is **left open**.
+Three cautions come first, because the paper puts them first. This is about a **reduced model**: one ray, one pattern of distortion, one direction of squeezing. It is not about full quantum gravity. The ordering result holds **at the vacuum, the quietest quantum state, and for a small quantum effect**, not for every state and every strength. And the main question, whether the bound holds as a full statement about operators, has the answer **no** (see the correction below).
 
 # A clock that cannot run forever
 
@@ -43,9 +43,11 @@ The first result holds in the model, for any number of modes and for **every** q
 
 Two further results are **proved** for the full operator statement, not just averages. One is a whole family of operator bounds, one for each choice of a free function. The other is the exact operator inequality on a window of states where the distortion is small enough, and on states that commute with the distortion.
 
-![What is proved, and what is open. The numbers in the text that bear on the open line are computed, and they are evidence only.](figures/intro_fig2_status.png){width=85%}
+![What is proved, and what is false. The small-cutoff numbers are computed and are a plateau, not a limit.](figures/intro_fig2_status.png){width=85%}
 
-What is **not** proved is the full operator inequality for every state. The paper states it as a conjecture, explains where the standard tools fail, and gives the obstruction: control of the off-diagonal terms in a certain basis. Small numerical tests, for one to three modes, find the inequality true, with its lowest eigenvalue positive. This is **computed**. It is evidence and not a proof, since the method gives only upper bounds on that eigenvalue. The four-mode runs have not converged, and the paper says so.
+**Correction (v1.0.4).** The paper has been corrected (its version 1.1), and this note says what changed. Its main open question was stated too broadly, and it has now been answered. As written, the operator inequality fails for one simple state, the vacuum, in the one-mode model. The reason is technical and not physical: for that state the right-hand side of the inequality is infinite while the clock is finite, so the inequality cannot hold. The truncated version used in the numerical tests, which keeps only a limited number of quantum levels, holds when few levels are kept and fails when many are kept. In one mode, with the usual numbers, the failure is certified rigorously at total occupation 300 and 400. The positive small numerical values are therefore a plateau and not a limit. How the failure continues as the number of levels grows without bound is argued in a sketch, not proved. The proved results are unaffected.
+
+The full operator inequality for every state is **false**, as just explained. The paper withdraws its two conjectures about it, explains where the standard tools fail, and gives the obstruction: the failure sits in the off-diagonal terms in a certain basis. Small numerical tests, for one to three modes with few levels, find the truncated inequality true, with its lowest eigenvalue positive. This is **computed**, and it does not persist at large cutoff. The four-mode runs have not converged, and the paper says so. What remains open is whether a smoothed version of the length restores an inequality.
 
 # The surprise: ordering matters
 
@@ -73,13 +75,13 @@ All of this is **proved** unless stated otherwise.
 - **The operator family bound** and the exact inequality on a window of states.
 - **The ordering result.** Full normal ordering breaks the bound at the vacuum for small kappa. Removing any fraction below one does not.
 - **A finiteness threshold.** The clock has a finite vacuum value only for kappa below a threshold. The exact criterion is proved, and the threshold values, such as 18.6 for one mode at starting size 0.1, are **computed**.
-- **The open problem**, with its obstruction and small-size numerics, **computed**.
+- **The failure of the operator inequality**: a domain counterexample at the vacuum, and its truncated form certified to fail at large cutoff in one mode (**certified**), with the obstruction.
 
 Not new: the Weyl ordering, the clock operator and its commutation rule come from [Cha26], and the classical bound comes from [Per26b].
 
 # Why it matters
 
-Quantum-gravity schemes need statements that survive quantization, and the ordering of operators is a place where they can quietly fail. This work shows that a natural focusing statement for a quantum clock holds with the source scheme's ordering and breaks with a plausible alternative, and it says why: the zero-point energy. It also marks the open problem sharply, so that others can attack it.
+Quantum-gravity schemes need statements that survive quantization, and the ordering of operators is a place where they can quietly fail. This work shows that a natural focusing statement for a quantum clock holds with the source scheme's ordering and breaks with a plausible alternative, and it says why: the zero-point energy. It also shows that the full operator statement is false, and marks what remains open sharply, so that others can attack it.
 
 # What this note does not do
 
@@ -96,6 +98,10 @@ It does not prove anything. It does not say the result holds beyond the reduced 
 
 We are grateful to Jason Glowney, whose geometric treatment of light, the light cone and hyperbolic curvature in *Arithmoí*, Book 1, led us to the hyperbolic-plane view of null data on which the classical paper, and hence this work, is built.
 
+```{=latex}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<15\baselineskip\ifdim\pagetotal>0pt\newpage\fi\fi
+```
+
 # Use of AI {-}
 
 Claude (Anthropic) was used in November 2026, under the author's direction, for drafting, figures and checks.
@@ -109,10 +115,6 @@ Claude (Anthropic) was used in November 2026, under the author's direction, for 
 The full paper, with the proofs, is *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering*, by Michaël Perreault.
 
 DOI: [doi:10.5281/zenodo.24575468](https://doi.org/10.5281/zenodo.24575468)
-
-```{=latex}
-\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<15\baselineskip\ifdim\pagetotal>0pt\newpage\fi\fi
-```
 
 # References {-}
 
