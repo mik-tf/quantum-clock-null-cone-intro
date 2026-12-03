@@ -1,7 +1,8 @@
 ---
 title: 'Does a quantum clock still obey the bound? `\\[1.2ex]\large\itshape`{=latex} Introductory text to A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering'
+description: "An introduction, without needing equations, to a quantum version of the light-cone clock rule: why the order of operators matters, and why the full operator form is false with one quantum mode. This version is a correction: it no longer calls the clock inequality sharp for the quantum model, and it says that the full operator form is false for one quantum mode and undecided for more."
 author: "Michaël Perreault"
-date: "2026-11-29"
+date: "2026-12-03"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -15,7 +16,11 @@ DOI of this text: [doi:10.5281/zenodo.24576562](https://doi.org/10.5281/zenodo.2
 
 This is an introductory text to the research paper *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering* [[Per26]](https://doi.org/10.5281/zenodo.24575468), by the same author. The paper has the proofs and the computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed.
 
-Three cautions come first, because the paper puts them first. This is about a **reduced model**: one ray, one pattern of distortion, one direction of squeezing. It is not about full quantum gravity. The ordering result holds **at the vacuum, the quietest quantum state, and for a small quantum effect**, not for every state and every strength. And the main question, whether the bound holds as a full statement about operators, has the answer **no** (see the correction below).
+Three cautions come first, because the paper puts them first. This is about a **reduced model**: one ray, one pattern of distortion, one direction of squeezing. It is not about full quantum gravity. The ordering result holds **at the vacuum, the quietest quantum state, and for a small quantum effect**, not for every state and every strength. And the main question, whether the bound holds as a full statement about operators, has the answer **no** when the model has one quantum mode; for two or more modes the paper does not decide it (see the corrections below).
+
+# Correction (v1.0.6) {#correction}
+
+Version 1.0.5 called the clock inequality sharp for the quantum model, and it called the full operator inequality false without saying for how many quantum modes. The paper's version 1.2.1 corrects both: no quantum sharpness is proved, and the full operator inequality is shown false for one quantum mode only; for two or more modes the paper does not decide it. This text now speaks of a clock inequality for averages, and it says for how many modes the operator inequality is false. The caption of Figure 2 now says the full inequality is shown false for one quantum mode only. The results it reports stand. Version 1.0.5 also said, without qualification, that the positive results of the small tests for one to three modes do not persist at large cutoff. This text now says that this failure is certified for one mode and computed for two, and that for three modes the paper infers it without having computed it. The paragraph on known results now calls its threshold the ordering threshold, as the paper does, and says what it is. Apart from these changes, matching wording elsewhere and small edits of phrasing, nothing changed.
 
 # A clock that cannot run forever
 
@@ -43,11 +48,11 @@ The first result holds in the model, for any number of modes and for **every** q
 
 Two further results are **proved** for the full operator statement, not just averages. One is a whole family of operator bounds, one for each choice of a free function. The other is the exact operator inequality on a window of states where the distortion is small enough, and on states that commute with the distortion.
 
-![What is proved, and what is false. The small-cutoff numbers are computed and are a plateau, not a limit.](figures/intro_fig2_status.png){width=85%}
+![What is proved, and what is false. The full inequality for every state is shown false for one quantum mode only (N=1 in the paper). The small-cutoff numbers are computed and are a plateau, not a limit.](figures/intro_fig2_status.png){width=85%}
 
-**Correction (v1.0.4).** The paper has been corrected (its version 1.1), and this note says what changed. Its main open question was stated too broadly, and it has now been answered. As written, the operator inequality fails for one simple state, the vacuum, in the one-mode model. The reason is technical and not physical: for that state the right-hand side of the inequality is infinite while the clock is finite, so the inequality cannot hold. The truncated version used in the numerical tests, which keeps only a limited number of quantum levels, holds when few levels are kept and fails when many are kept. In one mode, with the usual numbers, the failure is certified rigorously at total occupation 300 and 400. The positive small numerical values are therefore a plateau and not a limit. How the failure continues as the number of levels grows without bound is argued in a sketch, not proved. The proved results are unaffected. Since then, the paper's version 1.2 has added tests of smoothed lengths: in one mode they do not restore the inequality, except possibly at a few special smoothing widths that are still under study.
+**Correction (v1.0.4).** The paper has been corrected (its version 1.1), and this note says what changed. Its main open question was stated too broadly, and for one quantum mode it has now been answered. As written, the operator inequality fails for one simple state, the vacuum, in the one-mode model. The reason is technical and not physical: for that state the right-hand side of the inequality is infinite while the clock is finite, so the inequality cannot hold. The truncated version used in the numerical tests, which keeps only a limited number of quantum levels, holds when few levels are kept and fails when many are kept. In one mode, with the usual numbers, the failure is certified rigorously at total occupation 300 and 400. The positive small numerical values are therefore a plateau and not a limit. How the failure continues as the number of levels grows without bound is argued in a sketch, not proved. The proved results are unaffected. Since then, the paper's version 1.2 has added tests of smoothed lengths: in one mode they do not restore the inequality, except possibly at a few special smoothing widths that are still under study.
 
-The full operator inequality for every state is **false**, as just explained. The paper withdraws its two conjectures about it, explains where the standard tools fail, and gives the obstruction: the failure sits in the off-diagonal terms in a certain basis. Small numerical tests, for one to three modes with few levels, find the truncated inequality true, with its lowest eigenvalue positive. This is **computed**, and it does not persist at large cutoff. The four-mode runs have not converged, and the paper says so. Tests in one mode suggest that smoothing the length does not restore it, for smoothings that still grow like the length; this is **computed**, and the general case is stated as a conjecture.
+The full operator inequality for every state is **false** when the model has a single quantum mode, as just explained; for two or more modes the paper does not decide it. The paper withdraws its two conjectures about it, explains where the standard tools fail, and gives the obstruction: the failure sits in the off-diagonal terms in a certain basis. Small numerical tests, for one to three modes with few levels, find the truncated inequality true, with its lowest eigenvalue positive. This is **computed**, and it does not persist at large cutoff: the failure is certified for one mode and computed for two, and for three modes the paper infers it without having computed it. The four-mode runs have not converged, and the paper says so. Tests in one mode suggest that smoothing the length does not restore it, for smoothings that still grow like the length; this is **computed**, and the general case is stated as a conjecture.
 
 # The surprise: ordering matters
 
@@ -65,7 +70,7 @@ A related fact is also proved. The normal-ordered shear loses its positivity: it
 
 # How this relates to known results
 
-This echoes a known story. In quantum field theory, normal ordering is known to break the positivity of the energy density. The **quantum energy inequalities** of Ford and Roman [FR97], Fewster [Few12] and others, which are lower bounds on averaged normal-ordered energy, exist exactly to deal with that. The loss we find is the analogue for a clock. We are careful about what we claim. We prove a sharp clock inequality and its failure threshold in the reduced model. We do **not** claim the loss of positivity itself, which is known. The papers on quantum energy inequalities were read by abstract only, and the paper says so.
+This echoes a known story. In quantum field theory, normal ordering is known to break the positivity of the energy density. The **quantum energy inequalities** of Ford and Roman [FR97], Fewster [Few12] and others, which are lower bounds on averaged normal-ordered energy, exist exactly to deal with that. The loss we find is the analogue for a clock. We are careful about what we claim. We prove a clock inequality for averages and its ordering threshold in the reduced model: at the vacuum, removing any fraction of the zero-point term below one keeps the inequality once kappa is small enough, how small depending on the fraction, and removing all of it breaks it for small kappa. We do **not** claim the loss of positivity itself, which is known. The papers on quantum energy inequalities were read by abstract only, and the paper says so.
 
 # What is new
 
@@ -75,17 +80,17 @@ All of this is **proved** unless stated otherwise.
 - **The operator family bound** and the exact inequality on a window of states.
 - **The ordering result.** Full normal ordering breaks the bound at the vacuum for small kappa. Removing any fraction below one does not.
 - **A finiteness threshold.** The clock has a finite vacuum value only for kappa below a threshold. The exact criterion is proved, and the threshold values, such as 18.6 for one mode at starting size 0.1, are **computed**.
-- **The failure of the operator inequality**: a domain counterexample at the vacuum, and its truncated form certified to fail at large cutoff in one mode (**certified**), with the obstruction.
+- **The failure of the operator inequality in one quantum mode**: a domain counterexample at the vacuum, and its truncated form certified to fail at large cutoff (**certified**), with the obstruction.
 
 Not new: the Weyl ordering, the clock operator and its commutation rule come from [Cha26], and the classical bound comes from [Per26b].
 
 # Why it matters
 
-Quantum-gravity schemes need statements that survive quantization, and the ordering of operators is a place where they can quietly fail. This work shows that a natural focusing statement for a quantum clock holds with the source scheme's ordering and breaks with a plausible alternative, and it says why: the zero-point energy. It also shows that the full operator statement is false, and marks what remains open sharply, so that others can attack it.
+Quantum-gravity schemes need statements that survive quantization, and the ordering of operators is a place where they can quietly fail. This work shows that a natural focusing statement for a quantum clock holds with the source scheme's ordering and breaks with a plausible alternative, and it says why: the zero-point energy. It also shows that the full operator statement is false when the model has one quantum mode, and leaves it undecided for more, and marks clearly what remains open, so that others can attack it.
 
 # What this note does not do
 
-It does not prove anything. It does not say the result holds beyond the reduced model, away from the vacuum for the ordering result, or for a large quantum effect. The source [Cha26] is an unrefereed first version, and the paper says no claim here is about the full quantum gravity theory. Every item above marked proved is proved in the paper, and every item marked computed is computed there.
+The note itself proves nothing. It does not say the result holds beyond the reduced model, away from the vacuum for the ordering result, or for a large quantum effect. The source [Cha26] is an unrefereed first version, and the paper says no claim here is about the full quantum gravity theory. Every item above marked proved is proved in the paper, and every item marked computed is computed there.
 
 # Where to go next
 

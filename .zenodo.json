@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>A plain-language introduction to a research paper on how a quantum version of the clock bound on a null cone depends on operator ordering. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim.</p>",
+  "description": "<p>A plain-language introduction to a research paper on how a quantum version of the clock bound on a null cone depends on operator ordering. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim. This version is a correction: it no longer calls the clock inequality sharp for the quantum model, and it says that the full operator form is false for one quantum mode and undecided for more.</p>",
   "keywords": [
     "null cone",
     "quantum clock",
@@ -17,7 +17,7 @@
     "focusing"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24575468",
