@@ -2,7 +2,7 @@
 title: 'Does a quantum clock still obey the bound? `\\[1.2ex]\large\itshape`{=latex} Introductory text to A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering'
 description: "An introduction, without needing equations, to a quantum version of the light-cone clock rule: why the order of operators matters, and why the full operator form is false with one quantum mode. This version is a correction: it no longer calls the clock inequality sharp for the quantum model, and it says that the full operator form is false for one quantum mode and undecided for more."
 author: "Michaël Perreault"
-date: "2026-12-03"
+date: "2026-12-05"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -21,6 +21,8 @@ Three cautions come first, because the paper puts them first. This is about a **
 # Correction (v1.0.6) {#correction}
 
 Version 1.0.5 called the clock inequality sharp for the quantum model, and it called the full operator inequality false without saying for how many quantum modes. The paper's version 1.2.1 corrects both: no quantum sharpness is proved, and the full operator inequality is shown false for one quantum mode only; for two or more modes the paper does not decide it. This text now speaks of a clock inequality for averages, and it says for how many modes the operator inequality is false. The caption of Figure 2 now says the full inequality is shown false for one quantum mode only. The results it reports stand. Version 1.0.5 also said, without qualification, that the positive results of the small tests for one to three modes do not persist at large cutoff. This text now says that this failure is certified for one mode and computed for two, and that for three modes the paper infers it without having computed it. The paragraph on known results now calls its threshold the ordering threshold, as the paper does, and says what it is. Apart from these changes, matching wording elsewhere and small edits of phrasing, nothing changed.
+
+Version 1.0.7 changes one line of the text: the Use of AI line now names December 2026 as well as November. Nothing else in the text changed.
 
 # A clock that cannot run forever
 
@@ -109,7 +111,7 @@ We are grateful to Jason Glowney, whose geometric treatment of light, the light 
 
 # Use of AI {-}
 
-Claude (Anthropic) was used in November 2026, under the author's direction, for drafting, figures and checks.
+Claude (Anthropic) was used in November and December 2026, under the author's direction, for drafting, figures and checks.
 
 # Read the research paper {-}
 
