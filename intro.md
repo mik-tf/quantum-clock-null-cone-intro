@@ -2,7 +2,7 @@
 title: 'Does a quantum clock still obey the bound? `\\[1.2ex]\large\itshape`{=latex} Introductory text to A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering'
 description: "An introduction, without needing equations, to a quantum version of the light-cone clock rule: why the order of operators matters, and why the full operator form is false with one quantum mode. This version is a correction: it no longer calls the clock inequality sharp for the quantum model, and it says that the full operator form is false for one quantum mode and undecided for more."
 author: "Michaël Perreault"
-date: "2026-12-05"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -17,12 +17,6 @@ DOI of this text: [doi:10.5281/zenodo.24576562](https://doi.org/10.5281/zenodo.2
 This is an introductory text to the research paper *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering* [[Per26]](https://doi.org/10.5281/zenodo.24575468), by the same author. The paper has the proofs and the computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed.
 
 Three cautions come first, because the paper puts them first. This is about a **reduced model**: one ray, one pattern of distortion, one direction of squeezing. It is not about full quantum gravity. The ordering result holds **at the vacuum, the quietest quantum state, and for a small quantum effect**, not for every state and every strength. And the main question, whether the bound holds as a full statement about operators, has the answer **no** when the model has one quantum mode; for two or more modes the paper does not decide it (see the corrections below).
-
-# Correction (v1.0.6) {#correction}
-
-Version 1.0.5 called the clock inequality sharp for the quantum model, and it called the full operator inequality false without saying for how many quantum modes. The paper's version 1.2.1 corrects both: no quantum sharpness is proved, and the full operator inequality is shown false for one quantum mode only; for two or more modes the paper does not decide it. This text now speaks of a clock inequality for averages, and it says for how many modes the operator inequality is false. The caption of Figure 2 now says the full inequality is shown false for one quantum mode only. The results it reports stand. Version 1.0.5 also said, without qualification, that the positive results of the small tests for one to three modes do not persist at large cutoff. This text now says that this failure is certified for one mode and computed for two, and that for three modes the paper infers it without having computed it. The paragraph on known results now calls its threshold the ordering threshold, as the paper does, and says what it is. Apart from these changes, matching wording elsewhere and small edits of phrasing, nothing changed.
-
-Version 1.0.7 changes one line of the text: the Use of AI line now names December 2026 as well as November. Nothing else in the text changed.
 
 # A clock that cannot run forever
 
@@ -136,3 +130,9 @@ DOI: [doi:10.5281/zenodo.24575468](https://doi.org/10.5281/zenodo.24575468)
 [Per26] M. Perreault, *A one-mode quantization of the clock bound on a null cone, and its sensitivity to operator ordering*, 2026, Zenodo. [doi:10.5281/zenodo.24575468](https://doi.org/10.5281/zenodo.24575468).
 
 [Per26b] M. Perreault, *Affine length bounds the conformal excursion on a null cone: a sharp focusing inequality*, 2026, Zenodo. [doi:10.5281/zenodo.24572220](https://doi.org/10.5281/zenodo.24572220).
+
+# Correction (v1.0.6) {#correction}
+
+Version 1.0.5 called the clock inequality sharp for the quantum model, and it called the full operator inequality false without saying for how many quantum modes. The paper's version 1.2.1 corrects both: no quantum sharpness is proved, and the full operator inequality is shown false for one quantum mode only; for two or more modes the paper does not decide it. This text now speaks of a clock inequality for averages, and it says for how many modes the operator inequality is false. The caption of Figure 2 now says the full inequality is shown false for one quantum mode only. The results it reports stand. Version 1.0.5 also said, without qualification, that the positive results of the small tests for one to three modes do not persist at large cutoff. This text now says that this failure is certified for one mode and computed for two, and that for three modes the paper infers it without having computed it. The paragraph on known results now calls its threshold the ordering threshold, as the paper does, and says what it is. Apart from these changes, matching wording elsewhere and small edits of phrasing, nothing changed.
+
+Version 1.0.7 changes one line of the text: the Use of AI line now names December 2026 as well as November. Nothing else in the text changed.
